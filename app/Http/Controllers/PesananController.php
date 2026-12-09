@@ -8,6 +8,7 @@ use App\Enums\StatusPesanan;
 use App\Exceptions\Custom\MenuTidakTersediaException;
 use App\Exceptions\Custom\PesananTidakDitemukanException;
 use App\Exceptions\Custom\PembayaranGagalException;
+use App\Models\Pesanan;
 use Illuminate\Http\Request;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Validation\Rule;
@@ -155,5 +156,24 @@ class PesananController extends Controller
                 'metode' => $e->metodePembayaran
             ], 422);
         }
+    }
+
+    // Menghapus pesanan
+    public function destroy(int $id): JsonResponse
+    {
+        $pesanan = Pesanan::find($id);
+
+        if (!$pesanan) {
+            return response()->json([
+                'message' => 'Pesanan tidak ditemukan'
+            ], 404);
+        }
+
+        $pesanan->detailPesanans()->delete();
+        $pesanan->delete();
+
+        return response()->json([
+            'message' => 'Pesanan berhasil dihapus'
+        ]);
     }
 }
