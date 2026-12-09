@@ -19,3 +19,4 @@ Route::get('/pesanan/{id}', [PesananController::class, 'show']);
 Route::post('/pesanan', [PesananController::class, 'store']);
 Route::put('/pesanan/{id}/status', [PesananController::class, 'updateStatus']);
 Route::post('/pesanan/{id}/bayar', [PesananController::class, 'bayar']);
+Route::delete('/pesanan/{id}', [PesananController::class, 'destroy']);

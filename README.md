@@ -7,12 +7,11 @@
 
 ## Daftar Anggota Kelompok
 
-| No | NIM | Nama | Peran / Kontribusi |
-| :-: | --- | --- | --- |
-| 1 | *(Isi NIM)* | *(Isi Nama Anggota 1)* | *(Contoh: Arsitektur, Service & Repository)* |
-| 2 | *(Isi NIM)* | *(Isi Nama Anggota 2)* | *(Contoh: Model, Migrasi & Seeder)* |
-| 3 | *(Isi NIM)* | *(Isi Nama Anggota 3)* | *(Contoh: Modul Pembayaran OOP & Exception)* |
-| 4 | *(Isi NIM)* | *(Isi Nama Anggota 4)* | *(Contoh: Controller, API Routes & Testing)* |
+| No | NIM | Nama |
+| :-: | --- | --- |
+| 1 | 4525210054 | NEVILLA GHILAR APRYANTI |
+| 2 | 4525210030 | KAHLIL AR'RUMI KAICIL PUTERA |
+
 
 ---
 
